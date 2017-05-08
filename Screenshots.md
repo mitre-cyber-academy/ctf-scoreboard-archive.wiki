@@ -1,0 +1,15 @@
+## Admin interface
+
+![LDashboard](http://i.imgur.com/buXE5w0.png)
+![Export Achievements](http://i.imgur.com/A9xIfax.png)
+![List of Admins](http://i.imgur.com/fWrYDD6.png)
+![List of Challenges](http://i.imgur.com/GDW7KjD.png)
+![List of Challenge states](http://i.imgur.com/TDwCbXh.png)
+![List of Divisions](http://i.imgur.com/habgTmy.png)
+![List of flags](http://i.imgur.com/Ht3kH1N.png)
+![List of players](http://i.imgur.com/DvTSKEy.png)
+![New Achievement](http://i.imgur.com/zJEyxR0.png)
+![New category](http://i.imgur.com/T9aoZQI.png)
+![New challenge](http://i.imgur.com/9FDR7ex.png)
+![New solved challenge](http://i.imgur.com/riTO8Hc.png)
+![Game summary](http://i.imgur.com/t7paqlq.png)
